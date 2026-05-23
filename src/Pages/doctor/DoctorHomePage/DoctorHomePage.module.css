@@ -1,0 +1,129 @@
+.background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 1;
+}
+
+.backgroundBlack {
+    position: absolute;
+    left: 2%;
+    right: 2%;
+    top: 2%;
+    bottom: 2%;
+    border-radius: 50px;
+    background-color: black;
+    z-index: 2;
+}
+
+.img {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: 2; 
+    pointer-events: none; 
+}
+
+.txt {
+    position: fixed;
+    left: 110px;
+    right: 30%;
+    top: 25%;
+    color: white;
+    font-size: 24px;
+    font-weight: 600;
+    z-index: 5;
+}
+
+.welcomeback {
+    position: fixed;
+    left: 6%;
+    top: 15%;
+    color: white;
+    font-size: 50px;
+    font-weight: 700;
+    z-index: 5;
+}
+
+.dr {
+    color: #F5782D;
+}
+
+.newraportbtnbackground {
+    position: fixed;
+    top: 50%;
+    left: -50px;
+    background-color: #1a1a1a; 
+    height: 30%;
+    width: 40%;
+    border-radius: 50px;
+    padding: 25px 30px 30px 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    overflow-y: auto;
+    z-index: 4;
+}
+
+.newraportbtn, .button1, .button2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10;
+    
+    height: 80px;
+    width: 27%;
+    border-radius: 50px;
+    
+    background-color: rgba(18, 18, 18, 0.8);
+    backdrop-filter: blur(10px); 
+    
+    color: #FFFFFF;
+    font-size: 22px;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.button1 {
+    position: fixed;
+    top: 49%;
+    left: 9%;
+    border: 2px solid #6C5BD4;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+.button1:hover {
+    transform: translateY(-5px);
+    background-color: rgba(108, 91, 212, 0.15); 
+    box-shadow: 0 0 20px rgba(108, 91, 212, 0.6), inset 0 0 10px rgba(108, 91, 212, 0.2);
+    text-shadow: 0 0 8px rgba(108, 91, 212, 0.8);
+}
+
+.button1:active {
+    transform: translateY(-2px) scale(0.98);
+}
+
+.button2 {
+    position: fixed;
+    top: 66%;
+    left: 9%;
+    border: 2px solid #6C5BD4;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+.button2:hover {
+    transform: translateY(-5px);
+    background-color: rgba(108, 91, 212, 0.15);
+    box-shadow: 0 0 20px rgba(108, 91, 212, 0.6), inset 0 0 10px rgba(108, 91, 212, 0.2);
+    text-shadow: 0 0 8px rgba(108, 91, 212, 0.8);
+}
+
+.button2:active {
+    transform: translateY(-2px) scale(0.98);
+}

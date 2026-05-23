@@ -1,0 +1,194 @@
+.pageContainer {
+    width: 100%;
+    height: 100vh; 
+    /* background-color: black; */
+        background: linear-gradient(to right, #f77272, #03A9F4) !important;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    font-family: sans-serif;
+    overflow: hidden;
+}
+
+.mainContent {
+    flex: 1; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 70px 50px 70px; 
+    width: 100%;
+    box-sizing: border-box;
+    overflow-y: auto; 
+    
+    scrollbar-width: thin;
+    scrollbar-color: #444 transparent;
+}
+
+.mainContent::-webkit-scrollbar {
+    width: 8px;
+}
+.mainContent::-webkit-scrollbar-thumb {
+    background-color: #444;
+    border-radius: 4px;
+}
+
+.title {
+    color: white;
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 30px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.formWrapper {
+    width: 100%;
+    max-width: 1100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.inputsContainer {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 60px; 
+    margin-bottom: 40px;
+}
+
+.column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 25px; 
+}
+
+.sectionTitle {
+    color: #F5782D;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 5px;
+}
+
+.inputGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+}
+
+.label {
+    color: #bbb;
+    font-size: 14px;
+    font-weight: 500;
+    margin-left: 15px; 
+}
+
+.input {
+    width: 100%;
+    padding: 15px 25px;
+    border-radius: 50px;
+    background-color: #222224;
+    border: 1px solid #444;
+    color: white;
+    font-size: 16px;
+    outline: none;
+    box-sizing: border-box;
+    transition: all 0.2s;
+}
+
+.input:focus {
+    border-color: #F5782D;
+    background-color: #2a2a2c;
+}
+
+.selectField {
+    @extend .input; 
+    width: 100%;
+    padding: 15px 25px;
+    border-radius: 50px;
+    background-color: #222224;
+    border: 1px solid #444;
+    color: white;
+    font-size: 16px;
+    outline: none;
+    box-sizing: border-box;
+    cursor: pointer;
+    appearance: none;
+}
+
+.selectField:focus {
+    border-color: #F5782D;
+}
+
+.fileUploadContainer {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.hiddenFileInput {
+    display: none;
+}
+
+.fileUploadBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 20px;
+    border-radius: 20px; 
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 2px dashed #444;
+    color: #888;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.fileUploadBtn:hover, .dragActive .fileUploadBtn {
+    border-color: #F5782D;
+    color: white;
+    background-color: rgba(245, 120, 45, 0.1);
+}
+
+.createBtn {
+    width: 100%;
+    max-width: 400px;
+    padding: 18px 0;
+    background-color: #F5782D; 
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.1s, box-shadow 0.2s;
+    box-shadow: 0 4px 20px rgba(245, 120, 45, 0.4);
+    margin-bottom: 20px;
+}
+
+.createBtn:hover {
+    transform: translateY(-2px);
+}
+
+.createBtn:active {
+    transform: scale(0.98);
+}
+
+.errorMessage {
+    color: #ff4d4d;
+    background: rgba(255, 77, 77, 0.1);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    text-align: center;
+    width: 100%;
+    max-width: 600px;
+}

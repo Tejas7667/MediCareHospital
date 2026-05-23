@@ -1,0 +1,493 @@
+
+.wrapper {
+    position: absolute;
+    top: 80px;
+    bottom: 20px;
+    left: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.pageTitle {
+    color: white;
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    text-align: left;
+    width: 100%;
+    max-width: 900px;
+}
+
+.contentCard {
+    display: flex;
+    flex-direction: row;
+    background: rgba(30, 30, 30, 0.7);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 24px;
+    width: 100%;
+    max-width: 900px;
+    height: 75vh;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+    overflow: hidden;
+}
+
+.visualColumn {
+    width: 35%;
+    background: rgba(255, 255, 255, 0.03);
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    gap: 15px;
+}
+
+.photoContainer {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid rgba(108, 91, 212, 0.5); 
+    overflow: hidden;
+    background: #2a2a2a;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+}
+
+.profileImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.placeholderImage {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #888;
+    font-weight: 600;
+}
+
+.avatarPlaceholder {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #6C5BD4, #8E2DE2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    color: white;
+    font-weight: bold;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+}
+
+.userName {
+    color: white;
+    font-size: 24px;
+    font-weight: 600;
+    margin: 0;
+    text-align: center;
+}
+
+.userRole {
+    color: #b0b0b0;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    background: rgba(255,255,255,0.1);
+    padding: 4px 12px;
+    border-radius: 12px;
+}
+
+.ratingBadge {
+    margin-top: 10px;
+    background: rgba(255, 215, 0, 0.15);
+    color: #FFD700;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-weight: 600;
+    border: 1px solid rgba(255, 215, 0, 0.3);
+}
+
+.detailsColumn {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.detailsScrollArea {
+    flex: 1;
+    overflow-y: auto; 
+    padding-right: 10px; 
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255,255,255,0.2) transparent;
+}
+
+.detailsScrollArea::-webkit-scrollbar {
+    width: 6px;
+}
+.detailsScrollArea::-webkit-scrollbar-thumb {
+    background-color: rgba(255,255,255,0.2);
+    border-radius: 3px;
+}
+
+.sectionTitle {
+    color: #6C5BD4;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.infoGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 15px 30px;
+    margin-bottom: 25px;
+}
+
+.infoRow {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.label {
+    color: #888;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.value {
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.divider {
+    height: 1px;
+    background: rgba(255,255,255,0.1);
+    margin: 10px 0 25px 0;
+}
+
+.actionArea {
+    margin-top: 20px;
+    display: flex;
+    justify-content: flex-end;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    padding-top: 20px;
+}
+
+.editButton {
+    background: #6C5BD4;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 15px rgba(108, 91, 212, 0.3);
+}
+
+.editButton:hover {
+    background: #5b4cc4;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(108, 91, 212, 0.5);
+}
+
+.topNav {
+    position: absolute;
+    top: 20px;
+    left: 40px;
+    right: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+
+.navLeft {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.loading, .error {
+    color: white;
+    text-align: center;
+    margin-top: 20%;
+    font-size: 18px;
+}
+
+.servicesGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.serviceCard {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.2s;
+}
+
+.serviceCard:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.serviceInfo h4 {
+    margin: 0 0 5px 0;
+    color: white;
+    font-size: 16px;
+}
+
+.serviceInfo p {
+    margin: 0;
+    color: #aaa;
+    font-size: 13px;
+}
+
+.servicePrice {
+    color: #6C5BD4;
+    font-weight: bold;
+    margin-top: 5px;
+    display: block;
+    font-size: 14px;
+}
+
+.serviceActions {
+    display: flex;
+    gap: 10px;
+}
+
+.iconBtn {
+    background: transparent;
+    border: none;
+    color: #888;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 5px;
+    transition: color 0.2s;
+}
+
+.iconBtn:hover {
+    color: white;
+}
+
+.deleteBtn:hover {
+    color: #ff4d4d;
+}
+
+.addServiceBtn {
+    width: 100%;
+    padding: 12px;
+    border: 1px dashed rgba(255, 255, 255, 0.3);
+    background: transparent;
+    border-radius: 16px;
+    color: rgba(255, 255, 255, 0.6);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.addServiceBtn:hover {
+    border-color: #6C5BD4;
+    color: #6C5BD4;
+    background: rgba(108, 91, 212, 0.1);
+}
+
+.modalOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(5px);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal {
+    background: #1c1c1e;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 24px;
+    padding: 30px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}
+
+.modal h3 {
+    color: white;
+    margin: 0;
+    text-align: center;
+}
+
+.inputGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.inputGroup label {
+    color: #888;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.modalInput {
+    background: #2c2c2e;
+    border: 1px solid #444;
+    padding: 12px;
+    border-radius: 12px;
+    color: #b4aeae;
+    /* color: white; */
+    font-size: 14px;
+    outline: none;
+}
+
+.modalInput:focus {
+    border-color: #6C5BD4;
+}
+
+.modalActions {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.cancelBtn {
+    flex: 1;
+    padding: 12px;
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.saveBtn {
+    flex: 1;
+    padding: 12px;
+    background: #6C5BD4;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.loginGate {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px dashed rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 40px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.loginGateIcon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.loginGate h4 {
+    color: white;
+    font-size: 18px;
+    margin: 0;
+}
+
+.loginGate p {
+    color: #aaa;
+    font-size: 14px;
+    max-width: 300px;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.loginGateBtn {
+    margin-top: 10px;
+    background: #F5782D; 
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s;
+    text-decoration: none;
+}
+
+.loginGateBtn:hover {
+    transform: scale(1.05);
+}
+
+.serviceSearchInput {
+    width: 100%;
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 12px 15px;
+    border-radius: 12px;
+    color: white;
+    font-size: 14px;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+.serviceSearchInput:focus {
+    border-color: #6C5BD4;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Опционально для скролла списка услуг, если их много */
+.servicesGrid {
+  max-height: 300px;
+  overflow-y: auto;
+  margin-top: 10px;
+  /* Стилизация скроллбара */
+  scrollbar-width: thin;
+}

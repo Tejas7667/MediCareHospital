@@ -1,0 +1,82 @@
+npm start
+
+http://localhost:3000/
+--------------------------------
+
+admin@gmail.com
+alam123
+
+doctor@gmail.com
+doctor123
+
+
+
+
+Card details:-
+--------------------------
+
+Card Number: 4242 4242 4242 4242
+Expiration Date: Any valid future date (e.g., 12/30)
+CVC: Any 3 digits (e.g., 123)
+ZIP: 110001 , 12345
+
+
+*📢 Hospital Management System*
+
+*👥 3 Types of Users:*
+• 👨‍💼 Admin  
+• 👨‍⚕️ Doctor  
+• 🧑‍🤝‍🧑 Patient  
+
+━━━━━━━━━━━━━━━  
+*🛠️ Admin Features*  
+━━━━━━━━━━━━━━━  
+🔐 Login & Logout  
+➕ Add Doctor  
+⚙️ Manage Doctors  
+👤 View Profile  
+✏️ Edit Profile  
+
+━━━━━━━━━━━━━━━  
+*👨‍⚕️ Doctor Features*  
+━━━━━━━━━━━━━━━  
+🔐 Login & Logout  
+📅 Manage Schedule (Add Appointment Slots)  
+➕ Add Medical Services  
+⚙️ Manage Medical Services  
+📋 View Active Appointments  
+📄 View Appointment Details  
+📝 Create Report  
+📑 View Reports  
+🧪 Lab Test Referral in Reports  
+🤖 AI Assistant (Pending)  
+👤 View Profile  
+✏️ Edit Profile  
+
+━━━━━━━━━━━━━━━  
+*🧑‍🤝‍🧑 Patient Features*  
+━━━━━━━━━━━━━━━  
+🔐 Login & Logout  
+👨‍⚕️ View All Doctors  
+📅 Book Appointments  
+💳 Online Payment via Stripe API  
+👤 View Profile  
+✏️ Edit Profile  
+
+━━━━━━━━━━━━━━━  
+*🌐 Guest Access*  
+━━━━━━━━━━━━━━━  
+🏠 Homepage  
+ℹ️ About Us  
+📞 Contact Us  
+🩺 Services  
+📅 Appointment  
+
+━━━━━━━━━━━━━━━  
+*💻 Technology Stack*  
+━━━━━━━━━━━━━━━  
+⚙️ Backend: Java 21  
+🌱 Framework: Spring Boot  
+🗄️ ORM: Hibernate  
+💾 Database: PostgreSQL  
+🎨 UI: React  

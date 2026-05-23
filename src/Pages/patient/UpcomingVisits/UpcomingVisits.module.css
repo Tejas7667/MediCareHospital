@@ -1,0 +1,180 @@
+.pageContainer {
+    /* background-color: #000; */
+        background: linear-gradient(to right, #f77272, #03A9F4) !important;
+    min-height: 100vh;
+    color: #fff;
+}
+
+.content {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 100px 20px 40px;
+}
+
+.titleSection {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.backBtn {
+    background: #1c1c1e;
+    border: none;
+    color: #8e8e93;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.title {
+    font-size: 36px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card {
+    background: #1c1c1e;
+    border-radius: 25px;
+    padding: 24px 30px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    border: 1px solid #333;
+}
+
+/* Стилизация блока даты как на фото */
+.dateSide {
+    background: #232326;
+    min-width: 90px;
+    height: 100px;
+    padding: 10px;
+    border-radius: 20px;
+    text-align: center;
+    border: 2px solid #5a4ccb;
+    /* Фиолетовая рамка */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.day {
+    font-size: 28px;
+    font-weight: 800;
+    color: #fff;
+    line-height: 1;
+}
+
+.month {
+    font-size: 14px;
+    color: #5a4ccb;
+    /* Фиолетовый текст */
+    font-weight: 700;
+    margin-top: 4px;
+}
+
+.time {
+    font-size: 13px;
+    color: #8e8e93;
+    margin-top: 5px;
+}
+
+.infoSide {
+    flex: 1;
+}
+
+.doctorHeader {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.doctorHeader h3 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.spec {
+    color: #f5782d;
+    /* Оранжевый акцент */
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.servicesList {
+    font-size: 15px;
+    color: #8e8e93;
+}
+
+/* Правая сторона */
+.statusSide {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 15px;
+}
+
+.status {
+    font-size: 11px;
+    padding: 6px 14px;
+    border-radius: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.scheduled,
+.pending {
+    background: rgba(245, 120, 45, 0.15);
+    color: #f5782d;
+}
+
+.paid {
+    background: rgba(75, 181, 67, 0.15);
+    color: #4bb543;
+}
+
+.price {
+    font-size: 22px;
+    font-weight: 800;
+    color: #fff;
+}
+
+.divider {
+    width: 1px;
+    height: 60px;
+    background-color: #333;
+}
+
+.cancelSection {
+    padding-left: 10px;
+}
+
+.cancelBtn {
+    background: none;
+    border: none;
+    color: #444;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.cancelBtn:hover {
+    color: #ff3b30;
+    transform: scale(1.1);
+}
+
+.statusMsg {
+    text-align: center;
+    margin-top: 100px;
+    color: #8e8e93;
+}
